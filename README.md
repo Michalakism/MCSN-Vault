@@ -15,3 +15,5 @@ Key Features:
 • Smart Memory & Session Defense: Decrypted data stays in memory only while unlocked, paired with customizable auto-lock and automatic clipboard clearing to keep prying eyes out.
 
 Take back ownership of your digital life. Simple, fast, and strictly private.
+
+Download the app from the Releases section.
