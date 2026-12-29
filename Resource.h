@@ -1,0 +1,173 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Michael Michalakis
+
+//{{NO_DEPENDENCIES}}
+// Microsoft Visual C++ generated include file.
+// Used by MCSN Passwords.rc
+
+#define IDS_APP_TITLE			103
+
+#define IDR_MAINFRAME			128
+#define IDD_MCSNPASSWORDS_DIALOG	102
+#define IDD_ABOUTBOX			103
+#define IDM_ABOUT				104
+#define IDM_EXIT				105
+#define IDI_MCSNPASSWORDS			107
+#define IDI_SMALL				108
+#define IDC_MCSNPASSWORDS			109
+#define IDC_MYICON				2
+#ifndef IDC_STATIC
+#define IDC_STATIC				-1
+#endif
+
+// Menu commands
+#define IDM_CREATE_VAULT		200
+#define IDM_OPEN_VAULT			201
+#define IDM_LOCK_VAULT			202
+#define IDM_EXPORT_VAULT		203
+#define IDM_ADD_ENTRY			204
+#define IDM_GENERATE_PASSWORD	205
+#define IDM_SEARCH				206
+#define IDM_EDIT_ENTRY			207
+#define IDM_DELETE_ENTRY		208
+#define IDM_IMPORT_VAULT		209
+#define IDM_NEW_VAULT			1001
+
+#define IDM_MANAGE_FOLDERS		1013
+#define IDM_GENERATE_PW			2001
+#define IDM_SETTINGS			2002
+#define IDM_CHANGE_MASTER_PASSWORD 2003
+#define IDM_IMPORT_CSV_PASSWORDS	2010
+#define IDM_IMPORT_CSV_NOTES		2011
+#define IDM_IMPORT_CSV_CARDS		2012
+#define IDM_EXPORT_CSV_PASSWORDS	2013
+#define IDM_EXPORT_CSV_NOTES		2014
+#define IDM_EXPORT_CSV_CARDS		2015
+#define IDM_EXPORT_KDBX_PASSWORDS	2016
+#define IDM_EXPORT_KDBX_NOTES		2017
+#define IDM_EXPORT_KDBX_CARDS		2018
+#define IDM_SECURITY_NOTES		3002
+#define IDM_UPLOAD_FILE			3003
+#define IDM_VIEW_FILE			3004
+#define IDM_ADD_FOLDER			3005
+#define IDM_DELETE_FILE			3006
+#define IDM_MANAGE_CATEGORIES	3007
+#define IDM_VIEW_PASSWORD		3008
+#define IDM_VIEW_NOTE			3009
+#define IDM_EXPORT_FILE			3010
+#define IDM_COPY_FILE			3011
+#define IDM_CUT_FILE			3012
+#define IDM_PASTE_FILE			3013
+#define IDM_SELECT_ALL			3014
+#define IDM_CLEAR_SEARCH		3015
+
+// Main window tab layout
+#define IDC_MAIN_TABS			1900
+#define IDC_BTN_UPLOAD			1901
+#define IDC_BTN_VIEW			1902
+#define IDC_BTN_DELETE			1903
+#define IDC_BTN_ADD				1904
+#define IDC_BTN_EDIT			1905
+#define IDC_VIEW_TEXT			1906
+#define IDC_BTN_UP				1907
+#define IDC_FOLDER_PATH			1908
+#define IDC_SEARCH_LABEL		1909
+#define IDC_BTN_CLEAR_SEARCH	1910
+
+// Dialog IDs
+#define IDD_CREATE_VAULT		300
+#define IDD_OPEN_VAULT			301
+#define IDD_EDIT_ENTRY			302
+#define IDD_GENERATE_PASSWORD	303
+#define IDD_IMPORT_VAULT		304
+
+// Create Vault dialog controls
+#define IDC_VAULT_NAME			1100
+#define IDC_VAULT_PASSWORD		1101
+#define IDC_VAULT_PASSWORD_CONFIRM 1102
+#define IDC_VAULT_WARNING			1103
+#define IDC_VAULT_STRENGTH			1104
+#define IDC_VAULT_SECURITY_PROFILE	1105
+
+// Change Master Password dialog controls
+#define IDC_CHANGE_PW_CURRENT		1110
+#define IDC_CHANGE_PW_NEW			1111
+#define IDC_CHANGE_PW_CONFIRM		1112
+#define IDC_CHANGE_PW_STRENGTH		1113
+
+// Open Vault dialog controls
+#define IDC_OPEN_PATH				1200
+#define IDC_OPEN_BROWSE			1201
+#define IDC_OPEN_PASSWORD			1202
+
+// Edit Entry dialog controls
+#define IDC_ENTRY_TYPE			1300
+#define IDC_ENTRY_TITLE			1301
+#define IDC_ENTRY_USERNAME		1302
+#define IDC_ENTRY_PASSWORD		1303
+#define IDC_ENTRY_URL				1304
+#define IDC_ENTRY_NOTES			1305
+#define IDC_ENTRY_CATEGORY		1306
+#define IDC_ENTRY_TAGS			1307
+#define IDC_ENTRY_FAVORITE		1308
+#define IDC_ENTRY_FOLDER			1309
+#define IDC_ENTRY_ATTACH_NAME		1310
+#define IDC_ENTRY_ATTACH_BROWSE	1311
+#define IDC_ENTRY_ATTACH_REMOVE	1312
+#define IDC_ENTRY_COPY_USER		1313
+#define IDC_ENTRY_COPY_PASS		1314
+#define IDC_ENTRY_COPY_NOTE		1315
+#define IDC_ENTRY_SHOW_PASS		1316
+#define IDC_ENTRY_LAST_UPDATED	1317
+
+// Credit Card dialog controls
+#define IDC_CARD_NUMBER			1320
+#define IDC_CARD_HOLDER			1321
+#define IDC_CARD_EXPIRATION		1322
+#define IDC_CARD_CVV			1323
+#define IDC_CARD_COPY_NUMBER	1324
+#define IDC_CARD_COPY_HOLDER	1325
+#define IDC_CARD_COPY_EXP		1326
+#define IDC_CARD_COPY_CVV		1327
+
+// Generate Password dialog controls
+#define IDC_GEN_LENGTH			1400
+#define IDC_GEN_UPPER				1401
+#define IDC_GEN_LOWER				1402
+#define IDC_GEN_DIGITS			1403
+#define IDC_GEN_SYMBOLS			1404
+#define IDC_GEN_PASSPHRASE		1405
+#define IDC_GEN_RESULT			1406
+#define IDC_GEN_STRENGTH			1407
+#define IDC_GEN_COPY				1408
+#define IDC_GEN_REGENERATE		1409
+
+// Search
+#define IDC_SEARCH_BOX			1500
+
+// Settings dialog controls
+#define IDC_SET_INACTIVITY		1600
+#define IDC_SET_CLIPBOARD		1601
+#define IDC_SET_CONFIRM_OVERWRITE	1602
+
+// Manage Folders dialog controls
+#define IDC_FOLDER_LIST			1700
+#define IDC_FOLDER_ADD			1701
+#define IDC_FOLDER_RENAME		1702
+#define IDC_FOLDER_DELETE		1703
+
+// Generic text prompt
+#define IDC_PROMPT_TEXT			1800
+
+// Next default values for new objects
+//
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+
+#define _APS_NO_MFC					130
+#define _APS_NEXT_RESOURCE_VALUE	129
+#define _APS_NEXT_COMMAND_VALUE		32771
+#define _APS_NEXT_CONTROL_VALUE		1000
+#define _APS_NEXT_SYMED_VALUE		110
+#endif
+#endif

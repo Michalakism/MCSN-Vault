@@ -1,0 +1,39 @@
+# Visual Studio / MSBuild
+.vs/
+obj/
+bin/
+x64/
+test/obj/
+MCSN Passwords/
+*.obj
+*.pdb
+*.exe
+*.lib
+*.exp
+*.iobj
+*.ipdb
+*.idb
+*.tlog
+*.log
+*.res
+*.recipe
+*.lastbuildstate
+*.user
+*.suo
+*.opendb
+*.vsidx
+*.ipch
+*.db
+*.db-shm
+*.db-wal
+*.mpack
+
+# Editor / temp files
+*.TMP
+*~
+*.bak
+*.tmp
+
+# Vault data and exports (never commit user secrets)
+*.mcsnv
+*.kdbx
