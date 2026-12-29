@@ -1,4 +1,4 @@
-# MCSN Passwords
+# MCSN Vault
 
 A portable Windows password manager written in C++ with a native Win32 UI.
 No installation, no network access, and no telemetry — all vault data stays
