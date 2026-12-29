@@ -19,21 +19,22 @@ on the local machine.
 
 ### Visual Studio
 
-Open `MCSN Passwords.sln` (or `MCSN Passwords.slnx`) in Visual Studio 2022+
+Open `MCSN Passwords.sln` (or `MCSN Passwords.slnx`) in Visual Studio 2026
+(or Visual Studio 2022 after retargeting from platform toolset `v145`)
 with the **Desktop development with C++** workload, select `Release | x64`,
 and build. The output is `MCSN Vault.exe`.
 
 ### Command line
 
 Run `build.bat` from a Developer Command Prompt (or any prompt — the script
-locates the Visual Studio toolchain itself). The script builds
-`bin\Release\MCSN Vault.exe`.
+locates the Visual Studio toolchain itself using `vswhere.exe`). The script
+builds `bin\Release\MCSN Vault.exe`.
 
 ## Tests
 
 - `test\build_tests.bat` builds the headless core test suite
   (`test\core_tests.exe`).
-- `test\ui_tests.cs`, `test\sort_tests.cs`, and `test\ms_tests_tmp.cs` are
+- `test\ui_tests.cs`, `test\sort_tests.cs`, and `test\multiselect_tests.cs` are
   C# UI automation harnesses that drive the built `MCSN Vault.exe`.
 
 ## Project layout
@@ -45,7 +46,6 @@ locates the Visual Studio toolchain itself). The script builds
 | `kdbx_export.cpp` / `kdbx_export.h` | KDBX v4.1 export |
 | `password_generator.cpp` / `password_generator.h` | Password/passphrase generator |
 | `argon2/` | Bundled Argon2 reference implementation |
-| `src/` | Additional core sources |
 | `test/` | Core and UI tests |
 
 ## Security notes

@@ -1,13 +1,32 @@
 @echo off
-call "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvarsall.bat" x64
+setlocal
+
+where cl >nul 2>nul
+if %errorlevel% equ 0 goto :found_cl
+
+set "VSWHERE=%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe"
+if not exist "%VSWHERE%" (
+    echo Could not find vswhere.exe. Run from a Visual Studio x64 Developer Command Prompt.
+    exit /b 1
+)
+set "VSINSTALL="
+for /f "usebackq delims=" %%i in (`"%VSWHERE%" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath`) do set "VSINSTALL=%%i"
+if not defined VSINSTALL (
+    echo Could not locate a Visual Studio installation with C++ build tools.
+    exit /b 1
+)
+call "%VSINSTALL%\VC\Auxiliary\Build\vcvarsall.bat" x64
 if %errorlevel% neq 0 (
     echo Failed to set up build environment
     exit /b 1
 )
 
-set SRC=%~dp0
-set OUT=%~dp0bin\Release
-set OBJ=%~dp0obj
+:found_cl
+
+set "SRC=%~dp0"
+if "%SRC:~-1%"=="\" set "SRC=%SRC:~0,-1%"
+set "OUT=%SRC%\bin\Release"
+set "OBJ=%SRC%\obj"
 
 if not exist "%OUT%" mkdir "%OUT%"
 if not exist "%OBJ%" mkdir "%OBJ%"
